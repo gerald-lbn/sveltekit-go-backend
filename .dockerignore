@@ -1,0 +1,12 @@
+Dockerfile
+.dockerignore
+
+ui/.svelte-kit
+ui/node_modules
+ui/build
+ui/.prettierignore
+ui/.prettierrc
+ui/.npmrc
+
+.git
+.gitignore
